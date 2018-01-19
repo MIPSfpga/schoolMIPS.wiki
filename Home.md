@@ -20,6 +20,7 @@ The schoolMIPS have several versions (from simple to complex). Each of them is p
 [[/img/01_mem.jpg|00_simple]]
 
 ### 01_mmio
+System bus and peripheral devices are not shown
 [[/img/01_mem.jpg|01_mmio]]
 
 ### 02_irq
