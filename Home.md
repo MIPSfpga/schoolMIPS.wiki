@@ -8,8 +8,8 @@ The schoolMIPS have several versions (from simple to complex). Each of them is p
 - **04_pipeline_irq** - the pipelined version of 02_irq
 
 ## MIPS Acritecture documents
-- MIPS32 Instruction Set Quick Reference ([pdf](doc/MIPS32_Instruction Set Quick Reference.pdf))
-- MIPS Architecture For ProgrammersVolume II-A: The MIPS32 InstructionSet ([pdf](doc/MIPS32_Vol2_Instruction set.pdf))
+- MIPS32 Instruction Set Quick Reference ([pdf](doc/MIPS32_Instruction_Set_Quick_Reference.pdf))
+- MIPS Architecture For ProgrammersVolume II-A: The MIPS32 InstructionSet ([pdf](doc/MIPS32_Vol2_Instruction_set.pdf))
 
 ## Project documents
 - User manual ([Russian](doc/schoolMIPS_rus.pdf))
