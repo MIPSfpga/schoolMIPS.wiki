@@ -1,7 +1,4 @@
-
-# schoolMIPS
-
-This is a small MIPS CPU core originally based on Sarah L. Harris MIPS CPU. Its first version was written for [Young Russian Chip Architects](http://www.silicon-russia.com/2017/06/09/arduino-and-fpga/) summer school.
+A small MIPS CPU core originally based on Sarah L. Harris MIPS CPU. Its first version was written for [Young Russian Chip Architects](http://www.silicon-russia.com/2017/06/09/arduino-and-fpga/) summer school.
 
 The schoolMIPS have several versions (from simple to complex). Each of them is placed in the separate git branch:
 - **00_simple** - the simplest CPU without data memory, but the programs for this core are compiled using GNU gcc;
@@ -14,9 +11,10 @@ The schoolMIPS have several versions (from simple to complex). Each of them is p
 - MIPS32 Instruction SetQuick Reference (pdf)
 - MIPS Architecture For ProgrammersVolume II-A: The MIPS32 InstructionSet (pdf)
 
+
 ## Project documents
-- User manual (pdf: rus)
-- Slides for 00_simple version (pdf: rus, en)
+- User manual ([Russian](doc/schoolMIPS_rus.pdf))
+- Slides for 00_simple version ([Russian](doc/schoolMIPS_slides_rus.pdf), [English](doc/schoolMIPS_slides_rus.pdf))
 
 ## CPU design
 ### 00_simple
