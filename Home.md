@@ -1,9 +1,38 @@
-Welcome to the schoolMIPS wiki!
 
-[[/img/01_mem.jpg|01_mem]]
+# schoolMIPS
+
+This is a small MIPS CPU core originally based on Sarah L. Harris MIPS CPU. Its first version was written for [Young Russian Chip Architects](http://www.silicon-russia.com/2017/06/09/arduino-and-fpga/) summer school.
+
+The schoolMIPS have several versions (from simple to complex). Each of them is placed in the separate git branch:
+- **00_simple** - the simplest CPU without data memory, but the programs for this core are compiled using GNU gcc;
+- **01_mmio** - the same but with data memory, simple system bus and peripherals (pwm, gpio, als);
+- **02_irq** - data memory, system timer, interrupt and exceptions (CP0 coprocessor);
+- **03_pipeline** - the pipelined version of the simplest core with data memory 
+- **04_pipeline_irq** - the pipelined version of 02_irq
+
+## MIPS Acritecture documents
+- MIPS32 Instruction SetQuick Reference (pdf)
+- MIPS Architecture For ProgrammersVolume II-A: The MIPS32 InstructionSet (pdf)
+
+## Project documents
+- User manual (pdf: rus)
+- Slides for 00_simple version (pdf: rus, en)
+
+## CPU design
+### 00_simple
+[[/img/01_mem.jpg|00_simple]]
+
+### 01_mmio
+[[/img/01_mem.jpg|01_mmio]]
+
+### 02_irq
 [[/img/02_irq.jpg|02_irq]]
-[[/img/03_pipeline.jpg|03_pipeline]]
-[[/img/04_pipeline_irq.jpg|04_pipeline_irq]]
-[[/img/cpu_diagram.png|cpu_diagram]]
-[[/img/schoolMIPS_diagram.gif|schoolMIPS_diagram]]
 
+### 03_pipeline
+[[/img/03_pipeline.jpg|03_pipeline]]
+
+### 04_pipeline_irq
+[[/img/04_pipeline_irq.jpg|04_pipeline_irq]]
+
+### CPU versions comparison
+[[/img/schoolMIPS_diagram.gif|schoolMIPS_gif]]
