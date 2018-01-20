@@ -1,4 +1,4 @@
-A small MIPS CPU core originally based on Sarah L. Harris MIPS CPU. Its first version was written for [Young Russian Chip Architects](http://www.silicon-russia.com/2017/06/09/arduino-and-fpga/) summer school.
+A small MIPS CPU core originally based on Sarah L. Harris MIPS CPU ("Digital Design and Computer Arhitecture" by David Money Harris and Sarah L Harris). The first version of schoolMIPS was written for [Young Russian Chip Architects](http://www.silicon-russia.com/2017/06/09/arduino-and-fpga/) summer school.
 
 The schoolMIPS have several versions (from simple to complex). Each of them is placed in the separate git branch:
 - **00_simple** - the simplest CPU without data memory, but the programs for this core are compiled using GNU gcc;
@@ -7,13 +7,14 @@ The schoolMIPS have several versions (from simple to complex). Each of them is p
 - **03_pipeline** - the pipelined version of the simplest core with data memory 
 - **04_pipeline_irq** - the pipelined version of 02_irq
 
-## MIPS Acritecture documents
+[[/img/schoolMIPS_diagram.gif|schoolMIPS_gif]]
+
+## Documents
+- schoolMIPS User Manual ([Russian](doc/schoolMIPS_rus.pdf))
+- schoolMIPS Slides for 00_simple ([Russian](doc/schoolMIPS_slides_rus.pdf), [English](doc/schoolMIPS_slides_en.pdf))
+- Digital Design and Computer Arhitecture ([Russian](doc/digital-design-and-computer-architecture-russian-translation_July16_2016.pdf))
 - MIPS32 Instruction Set Quick Reference ([pdf](doc/MIPS32_Instruction_Set_Quick_Reference.pdf))
 - MIPS Architecture For ProgrammersVolume II-A: The MIPS32 InstructionSet ([pdf](doc/MIPS32_Vol2_Instruction_set.pdf))
-
-## Project documents
-- User manual ([Russian](doc/schoolMIPS_rus.pdf))
-- Slides for 00_simple version ([Russian](doc/schoolMIPS_slides_rus.pdf), [English](doc/schoolMIPS_slides_rus.pdf))
 
 ## CPU design
 ### 00_simple
@@ -31,6 +32,3 @@ System bus and peripheral devices are not shown
 
 ### 04_pipeline_irq
 [[/img/04_pipeline_irq.jpg|04_pipeline_irq]]
-
-### CPU versions comparison
-[[/img/schoolMIPS_diagram.gif|schoolMIPS_gif]]
