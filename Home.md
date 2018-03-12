@@ -18,7 +18,7 @@ The schoolMIPS have several versions (from simple to complex). Each of them is p
 
 ## CPU design
 ### 00_simple
-[[/img/01_mem.jpg|00_simple]]
+[[/img/00_simple.jpg|00_simple]]
 
 ### 01_mmio
 System bus and peripheral devices are not shown
