@@ -12,10 +12,11 @@ The schoolMIPS have several versions (from simple to complex). Each of them is p
 
 ## Documents
 - schoolMIPS User Manual ([Russian](doc/schoolMIPS_rus.pdf))
-- schoolMIPS Slides for 00_simple ([Russian](doc/schoolMIPS_slides_rus.pdf), [English](doc/schoolMIPS_slides_en.pdf))
+- schoolMIPS slides for 00_simple ([Russian](doc/schoolMIPS_slides_rus.pdf), [English](doc/schoolMIPS_slides_en.pdf))
 - Digital Design and Computer Arhitecture ([Russian](doc/digital-design-and-computer-architecture-russian-translation_July16_2016.pdf))
 - MIPS32 Instruction Set Quick Reference ([pdf](doc/MIPS32_Instruction_Set_Quick_Reference.pdf))
 - MIPS Architecture For ProgrammersVolume II-A: The MIPS32 InstructionSet ([pdf](doc/MIPS32_Vol2_Instruction_set.pdf))
+- AHB-Lite slides ([English](doc/AHB-Lite_slides_en.pdf))
 
 ## CPU design
 ### 00_simple
