@@ -8,8 +8,6 @@ The schoolMIPS have several versions (from simple to complex). Each of them is p
 - **04_pipeline_irq** - the pipelined version of 02_irq
 - **05_pipeline_ahb** - 04_pipeline_irq with AHB-Lite bus support and Scratchpad RAM
 
-[[/img/schoolMIPS_diagram.gif|schoolMIPS_gif]]
-
 ## Documents
 - schoolMIPS User Manual ([Russian](doc/schoolMIPS_rus.pdf))
 - schoolMIPS slides for 00_simple ([Russian](doc/schoolMIPS_slides_rus.pdf), [English](doc/schoolMIPS_slides_en.pdf))
