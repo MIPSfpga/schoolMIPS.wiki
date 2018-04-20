@@ -17,7 +17,7 @@ The schoolMIPS have several versions (from simple to complex). Each of them is p
 - AHB-Lite slides ([English](doc/AHB-Lite_slides_en.pdf))
 
 ## Software
-You can use [ubuntu-hdl-tools-install](https://github.com/zhelnio/ubuntu-hdl-tools-install) project to create the virtual machine with a set of HDL and MIPS development tools:
+You can use [ubuntu-hdl-tools-install](https://github.com/zhelnio/ubuntu-hdl-tools-install) project to create an Ubuntu virtual machine with a set of HDL and MIPS development tools:
  - Icarus Verilog & GTKWave
  - MARS MIPS Simulator
  - Intel Quartus Lite 17.1
