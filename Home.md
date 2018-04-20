@@ -16,6 +16,18 @@ The schoolMIPS have several versions (from simple to complex). Each of them is p
 - MIPS Architecture For ProgrammersVolume II-A: The MIPS32 InstructionSet ([pdf](doc/MIPS32_Vol2_Instruction_set.pdf))
 - AHB-Lite slides ([English](doc/AHB-Lite_slides_en.pdf))
 
+## Software
+You can use [ubuntu-hdl-tools-install](https://github.com/zhelnio/ubuntu-hdl-tools-install) project to create the virtual machine with a set of HDL and MIPS development tools:
+ - Icarus Verilog & GTKWave
+ - MARS MIPS Simulator
+ - Intel Quartus Lite 17.1
+ - Xilinx Vivado SDK 2018.1
+ - MIPS Toolchain
+ - Microsoft Visual Studio Code
+ - Sublime Text 3
+ - git
+ - openocd
+
 ## CPU design
 ### 00_simple
 [[/img/00_simple.jpg|00_simple]]
