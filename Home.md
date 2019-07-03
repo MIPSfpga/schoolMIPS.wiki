@@ -16,6 +16,11 @@ The schoolMIPS have several versions (from simple to complex). Each of them is p
 - MIPS Architecture For ProgrammersVolume II-A: The MIPS32 InstructionSet ([pdf](doc/MIPS32_Vol2_Instruction_set.pdf))
 - AHB-Lite slides ([English](doc/AHB-Lite_slides_en.pdf))
 
+## Examples
+Examples of using this kernel as an element of a multiprocessor system:   
+1. A.E. Ryazanova, A.A. Amerikanov, E. V Lezhnev, Development of multiprocessor system-on-chip based on soft processor cores schoolMIPS, J. Phys. Conf. Ser. 1163 (2019) 012026. [doi:10.1088/1742-6596/1163/1/012026](https://iopscience.iop.org/article/10.1088/1742-6596/1163/1/012026).
+2. [Innovate FPGA 2019 project: EM028 » NoC-based multiprocessing system prototype](http://www.innovatefpga.com/cgi-bin/innovate/teams.pl?Id=EM028)
+
 ## Software
 You can use [ubuntu-hdl-tools-install](https://github.com/zhelnio/ubuntu-hdl-tools-install) project to create an Ubuntu virtual machine with a set of HDL and MIPS development tools:
  - Icarus Verilog & GTKWave
